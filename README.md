@@ -2,16 +2,7 @@
 
 Welcome to the Podcast Summarizer project – a personal tool designed to automatically extract and condense the key points from podcast episodes using AI. Simply provide the RSS feed URL, and the project downloads, transcribes, and summarizes the episode for you.
 
-## Project Demo GIF
-
-<div align="center">
-   <img src="content/podcast/group-8-mini-sem-6.gif" width="100%" max-width="800"/>
-</div>
-![Podcast Summarizer Demo](content/podcast/your_gif_name.gif)
-
 ## Demo Overview
-
-Watch the demo GIF to see the process in action:
 
 1. The app opens and displays the main page.
 2. You obtain a podcast RSS feed URL from sources like [Listen Notes](https://www.listennotes.com) or [Castos](https://castos.com/tools/find-podcast-rss-feed/).
